@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>VaartaChat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Chat App Login</h2>
+    <input id="username" placeholder="Enter username" />
+    <button onclick="login()">Login</button>
+</div>
+
+<script>
+function login() {
+    const username = document.getElementById("username").value;
+    if(username){
+        localStorage.setItem("username", username);
+        window.location.href = "chat.html";
+    }
+}
+</script>
+
+</body>
+</html>
